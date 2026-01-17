@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/SoniyaPortfolio/static/css/main.d4f99ec3.css",
+    "main.js": "/SoniyaPortfolio/static/js/main.4cd578be.js",
+    "static/js/453.ad7768ec.chunk.js": "/SoniyaPortfolio/static/js/453.ad7768ec.chunk.js",
+    "static/media/MyImage3.png": "/SoniyaPortfolio/static/media/MyImage3.a866d06051f6c99fd56a.png",
+    "index.html": "/SoniyaPortfolio/index.html",
+    "main.d4f99ec3.css.map": "/SoniyaPortfolio/static/css/main.d4f99ec3.css.map",
+    "main.4cd578be.js.map": "/SoniyaPortfolio/static/js/main.4cd578be.js.map",
+    "453.ad7768ec.chunk.js.map": "/SoniyaPortfolio/static/js/453.ad7768ec.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d4f99ec3.css",
+    "static/js/main.4cd578be.js"
+  ]
+}
